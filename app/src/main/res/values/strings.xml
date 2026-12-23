@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">وَرَق</string>
+    <string name="app_tagline">مفكرتك اليومية الهادئة</string>
+    <string name="search_placeholder">ابحث في مذكراتك، الوسوم أو المهام…</string>
+    <string name="section_notes">المذكرات</string>
+    <string name="section_pinned">المثبتة</string>
+    <string name="section_checklists">المهام</string>
+    <string name="section_archive">الأرشيف</string>
+    <string name="new_note">مذكرة جديدة</string>
+    <string name="note_title_hint">عنوان المذكرة…</string>
+    <string name="note_body_hint">ابدأ الكتابة بحرية…</string>
+    <string name="add_task_hint">أضف مهمة جديدة…</string>
+    <string name="note_deleted">تم حذف المذكرة</string>
+    <string name="note_archived">تم نقل المذكرة إلى الأرشيف</string>
+    <string name="note_restored">تم استعادة المذكرة</string>
+    <string name="undo">تراجع</string>
+</resources>
